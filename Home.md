@@ -9,12 +9,10 @@ This is a wiki containing documentation for sleep-well API web application proje
 
 ## Application Architecture
 
-* [[Domain Model]]
-
 * [[Class Diagram]]
 
-* [[Database Model]]
+* [[Sequence Diagram]]
+
+* [[Domain Model]]
 
 * [[Use Case Diagram]]
-
-* [[Sequence Diagram]]
