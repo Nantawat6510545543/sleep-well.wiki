@@ -7,12 +7,14 @@ This is a wiki containing documentation for sleep-well API web application proje
 
 * [Presentation Slide]()
 
-## Project Model
+## Application Architecture
 
 * [[Domain Model]]
 
 * [[Class Diagram]]
 
 * [[Database Model]]
+
+* [[Use Case Diagram]]
 
 * [[Sequence Diagram]]
