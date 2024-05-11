@@ -5,7 +5,11 @@ This is a wiki containing documentation for sleep-well API web application proje
 
 * [[Testing plan]]
 
-* [Presentation Slide]()
+* [Data Acquisition and Integration Presentation Slide]()
+
+* [Software Testing Presentation Slide]()
+
+* [Data Analytics Presentation Slide]()
 
 ## Application Architecture
 
