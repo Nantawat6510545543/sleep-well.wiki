@@ -15,29 +15,29 @@ The use case involves the user interacting with a Django-based API to retrieve s
 
 ## Basic Flow:
 1. **User Requests Sleep Information List**
-   - User sends a GET request to the endpoint for listing sleep information (`/api/sleep/`).
+   - User sends a GET request to the endpoint for listing sleep information (`/info/sleep/`).
    - The API returns a list of sleep entries with details such as sleep time, person ID, and additional data about the closest weather and noise stations for each entry.
    - User can optionally filter the sleep entries by specifying query parameters for the day, month, or year.
 
 2. **User Requests Detailed Sleep Information**
-   - User sends a GET request to the endpoint for retrieving detailed sleep information (`/api/sleep/<sleep_id>/`).
+   - User sends a GET request to the endpoint for retrieving detailed sleep information (`/info/sleep/<sleep_id>/`).
    - The API returns detailed information about the specific sleep entry identified by `sleep_id`, including data about the closest weather and noise stations for that entry.
 
 3. **User Requests Sleep Information by Person**
-   - User sends a GET request to the endpoint for listing sleep information by person (`/api/person/<person_id>/sleep/`).
+   - User sends a GET request to the endpoint for listing sleep information by person (`/info/sleep/person/<person_id>/`).
    - The API returns sleep entries associated with the specified person ID, along with data about the closest weather and noise stations for each entry.
 
 4. **User Requests Sleep Information by Location**
-   - User sends a GET request to the endpoint for listing sleep information by location (`/api/sleep/location/<lat>/<lon>/`).
-   - Optionally, the user can specify a range in kilometers (`/api/sleep/location/<lat>/<lon>/<km>/`) to filter sleep entries within that range of the given location.
+   - User sends a GET request to the endpoint for listing sleep information by location (`/info/sleep/location/<lat>-<lon>/`).
+   - Optionally, the user can specify a range in kilometers (`/info/sleep/location/<lat>-<lon>/rang/<km>/`) to filter sleep entries within that range of the given location.
    - The API returns sleep entries within the specified range of the provided latitude and longitude coordinates, along with data about the closest weather and noise stations for each entry.
 
 5. **User Requests Sleep Analytics**
-   - User sends a GET request to the endpoint for retrieving sleep analytics (`/api/sleep/analytics/`).
+   - User sends a GET request to the endpoint for retrieving sleep analytics (`/info/sleep-analytics/`).
    - The API returns analytics data for sleep information, including average sleep scores, opinion analytics based on sleep comments, and environmental data for each person.
 
 6. **User Requests Sleep Analytics by Person**
-   - User sends a GET request to the endpoint for retrieving sleep analytics by person (`/api/person/<person_id>/sleep/analytics/`).
+   - User sends a GET request to the endpoint for retrieving sleep analytics by person (`/info/sleep-analytics/person/<person_id>/`).
    - The API returns analytics data related to sleep information for the specified person ID, including average sleep scores, opinion analytics based on sleep comments, and environmental data.
 
 ## Postconditions:
