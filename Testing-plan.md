@@ -35,40 +35,64 @@ Due to inconsistent results from Analytics AI, sentiment scores were not tested 
 # Test Scenarios
 
 ## Scenario 1: Retrieve Sleep Information
+
 ### Scenario Description
-Test retrieving sleep entries based on various criteria.
+Test the functionality to retrieve sleep entries based on various criteria.
+
 ### Preconditions
 User is connected to the database.
+
 ### Steps
 1. Send a GET request to `/info/sleep/` as the starting point URL.
+
 ### Expected Results
-User is redirected successfully to `/info/sleep/` with sleep entries in JSON format.
+- User is redirected successfully to `/info/sleep/`.
+- Sleep entries are returned in JSON format.
+
+---
 
 ## Scenario 2: Retrieve Person Information
+
 ### Scenario Description
-Test endpoints for retrieving person information.
+Test endpoints for retrieving information about persons.
+
 ### Preconditions
 User is connected to the database.
+
 ### Steps
 1. Send a GET request to `/info/person/` as the starting point URL.
+
 ### Expected Results
-User is redirected successfully to `/info/person/` with person entries in JSON format.
+- User is redirected successfully to `/info/person/`.
+- Person entries are returned in JSON format.
+
+---
 
 ## Scenario 3: Retrieve Sleep Analytics Information
+
 ### Scenario Description
 Test endpoints for performing sleep analytics.
+
 ### Preconditions
 User is connected to the database.
+
 ### Steps
 1. Send a GET request to `/info/sleep-analytics/` as the starting point URL.
+
 ### Expected Results
-User is redirected successfully to `/info/sleep-analytics/` with sleep analytics entries in JSON format.
+- User is redirected successfully to `/info/sleep-analytics/`.
+- Sleep analytics entries are returned in JSON format.
+
+---
 
 ## Scenario 4: Validate View Functionality and Template Rendering
+
 ### Scenario Description
-Ensure each view within the API functions correctly.
+Ensure each view within the API functions as intended, handling specific and general cases appropriately.
+
 ### Preconditions
-Ensure relevant data exists according to specified preconditions.
+Ensure relevant data exists according to specified preconditions (e.g., a person with ID 1, a sleep record with ID 1).
+
 ### Test Steps
 1. Access the Index View.
 2. Access the Visualize List View.
@@ -77,23 +101,9 @@ Ensure relevant data exists according to specified preconditions.
 5. Access the Sleep Info List View with ID 1.
 6. Access the Sleep Info List View without specifying a Sleep ID.
 7. Access the Sleep Visualize View with Person ID 1.
-### Expected Result
-- Verify responses return a status code 200 (OK).
-- Confirm the correct template is rendered.
-- Verify data is returned in JSON format.
 
-## Scenario 5: Validate Environmental Analysis Functions
-### Scenario Description
-Verify accuracy and functionality of environmental analysis methods.
-### Preconditions
-Ensure relevant data is available for testing.
-### Test Steps
-1. Test Get Closest Station.
-2. Test Get Environments.
-3. Test Check Environment.
-### Expected Result
-- Validate returned closest station matches expected result.
-- Confirm environment dictionary matches specified average values.
-- Ensure environmental calculations and checks produce accurate results.
-
+### Expected Results
+- Verify that accessing the view returns a response with status code 200 (OK).
+- Confirm that the correct template is rendered.
+- Verify that the correct data is returned in JSON
 ---
