@@ -12,7 +12,7 @@ This is a wiki containing documentation for sleep-well API web application proje
 * [Presentation Slide](https://www.canva.com/design/DAGFIKH-IlE/nfKJgVQ_KBdTZhvWV0iylQ/edit?utm_content=DAGFIKH-IlE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ### Data Analytics
-* [Report]()
+* [Report](https://docs.google.com/document/d/1AnWVKcAOHudb4XIKmtzIRYZX4FPWTu0dS11czNXTMd4/edit?usp=sharing)
 * [Colab](https://colab.research.google.com/drive/18YE41cj9SSc-1rZnC75SQi0EH7gFxTQ2?usp=sharing)
 * [Presentation Slide]()
 
