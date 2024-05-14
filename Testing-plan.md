@@ -31,7 +31,6 @@ Due to inconsistent results from Analytics AI, sentiment scores were not tested 
 - Number of defects identified: 1
 
 ---
-
 # Test Scenarios
 
 ## Scenario 1: Retrieve Sleep Information
@@ -105,5 +104,28 @@ Ensure relevant data exists according to specified preconditions (e.g., a person
 ### Expected Results
 - Verify that accessing the view returns a response with status code 200 (OK).
 - Confirm that the correct template is rendered.
-- Verify that the correct data is returned in JSON
+- Verify that the correct data is returned in JSON format.
+
+---
+
+## Scenario 5: Validate Environmental Analysis Functions
+
+### Scenario Description
+Verify the accuracy and functionality of environmental analysis methods that calculate closest weather stations, average environmental conditions, and environment checks for sleep scenarios.
+
+### Preconditions
+Ensure relevant sleep, weather, and noise data is available for testing.
+Confirm the existence of methods (`get_closest_station`, `get_environments`, `check_environment`) within the testing framework.
+
+### Test Steps
+1. Test Get Closest Station.
+2. Test Get Environments.
+3. Test Check Environment.
+
+### Expected Results
+- Validate that the returned closest station matches the expected result specified in the test cases.
+- Confirm that the environment dictionary returned by `get_environments` matches the expected average values (temp_avg, precip_avg, humidity_avg, noise_avg) for each sleep scenario.
+- Ensure that the returned dictionary from `get_environments` contains keys (`avg_temp_c`, `avg_precip_mm`, `avg_humidity`, `avg_noise`) with values closely matching the specified average environment values.
+- Verify that the environmental calculations and checks align with expected behavior and produce accurate results.
+
 ---
